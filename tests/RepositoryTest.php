@@ -2,7 +2,8 @@
 
 namespace DealNews\Repository\Tests;
 
-use \DealNews\Repository\Repository;
+use DealNews\Repository\Repository;
+use PHPUnit\Framework\Attributes\Group;
 
 /**
  * Repository Tests
@@ -10,8 +11,8 @@ use \DealNews\Repository\Repository;
  * @author      Brian Moon <brianm@dealnews.com>
  * @copyright   1997-Present DealNews.com, Inc
  * @package     Repository
- * @group       unit
  */
+#[Group('unit')]
 class RepositoryTest extends \PHPUnit\Framework\TestCase {
     public function testCache() {
         $db = new StorageMock();
